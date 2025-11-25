@@ -1,0 +1,13 @@
+---
+title: "Main Page"
+author: "Abigail Hardy"
+date: "11/25/2025"
+---
+
+# Awesome
+
+Amy Schumer stinks
+
+```{python}
+print("hello, world")
+```
